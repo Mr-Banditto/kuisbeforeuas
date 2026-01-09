@@ -9,7 +9,6 @@ class Penyewa extends Model
     protected $table = 'penyewa';
     protected $guarded = [];
 
-    // Relasi: Satu penyewa bisa punya banyak riwayat kontrak
     public function kontrakSewa()
     {
         return $this->hasMany(KontrakSewa::class, 'penyewa_id');

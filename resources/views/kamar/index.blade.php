@@ -29,10 +29,8 @@
                     </span>
                 </td>
                     <td class="px-6 py-4 flex space-x-2">
-                    <!-- Tombol Edit (Ini pakai <a> karena GET) -->
                     <a href="{{ route('kamar.edit', $k->id) }}" class="text-indigo-600 hover:text-indigo-900">Edit</a>
 
-                    <!-- Tombol Hapus (WAJIB pakai <form> karena DELETE) -->
                     <form action="{{ route('kamar.destroy', $k->id) }}" method="POST" onsubmit="return confirm('Yakin ingin menghapus kamar ini?')">
                         @csrf
                         @method('DELETE')
